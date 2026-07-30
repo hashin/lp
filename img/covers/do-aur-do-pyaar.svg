@@ -1,0 +1,24 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#ff3d81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <circle cx="120" cy="90" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="700" cy="380" r="110" fill="#ffffff" opacity="0.08"/>
+  <circle cx="640" cy="90" r="6" fill="#ffffff" opacity="0.5"/>
+  <circle cx="600" cy="140" r="4" fill="#ffffff" opacity="0.4"/>
+  <circle cx="670" cy="150" r="3" fill="#ffffff" opacity="0.4"/>
+  <!-- toothpaste tube, the essay's central metaphor for love -->
+  <g transform="translate(300,140)">
+    <path d="M0 30 Q0 10 20 10 L160 10 Q180 10 180 40 L180 220 Q180 260 140 260 L40 260 Q0 260 0 220 Z" fill="#ffffff" opacity="0.92"/>
+    <path d="M20 10 L10 -20 L150 -20 L160 10 Z" fill="#ffffff" opacity="0.92"/>
+    <rect x="55" y="-46" width="50" height="30" rx="6" fill="#ffffff" opacity="0.92"/>
+    <path d="M20 60 Q90 40 160 60" stroke="#ff3d81" stroke-width="6" fill="none" opacity="0.55"/>
+    <path d="M20 90 Q90 72 160 90" stroke="#ff3d81" stroke-width="6" fill="none" opacity="0.4"/>
+  </g>
+  <!-- heart, squeezed out of the tube -->
+  <path d="M400 330 C400 300 440 290 452 315 C464 290 504 300 504 330 C504 360 452 395 452 395 C452 395 400 360 400 330 Z" fill="#ffffff" opacity="0.95"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f9b8e"/>
+      <stop offset="100%" stop-color="#0c5c74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <!-- soft monsoon rain lines -->
+  <g stroke="#ffffff" stroke-width="2" opacity="0.12">
+    <line x1="60" y1="0" x2="20" y2="120"/>
+    <line x1="140" y1="0" x2="100" y2="120"/>
+    <line x1="660" y1="20" x2="620" y2="140"/>
+    <line x1="740" y1="20" x2="700" y2="140"/>
+  </g>
+  <!-- a circle split by a jagged line, evoking partition -->
+  <g transform="translate(400,225)">
+    <clipPath id="leftHalf3">
+      <path d="M-150 -150 L0 -150 L-14 -90 L10 -40 L-16 10 L8 60 L-10 110 L0 150 L-150 150 Z"/>
+    </clipPath>
+    <clipPath id="rightHalf3">
+      <path d="M150 -150 L0 -150 L14 -90 L-10 -40 L16 10 L-8 60 L10 110 L0 150 L150 150 Z"/>
+    </clipPath>
+    <circle r="150" fill="#ffffff" opacity="0.14" clip-path="url(#leftHalf3)"/>
+    <circle r="150" fill="#ffffff" opacity="0.22" clip-path="url(#rightHalf3)"/>
+  </g>
+  <!-- a small heart bridging the divide -->
+  <path d="M400 205 C400 188 420 182 428 197 C436 182 456 188 456 205 C456 222 428 242 428 242 C428 242 400 222 400 205 Z" fill="#ffffff" opacity="0.92"/>
+</svg>

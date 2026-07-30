@@ -1,0 +1,30 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7b733"/>
+      <stop offset="100%" stop-color="#fc4a1a"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <circle cx="600" cy="120" r="220" fill="url(#glow4)"/>
+  <!-- a nostalgic letter, tilted -->
+  <g transform="translate(300,150) rotate(-8)">
+    <rect x="0" y="0" width="260" height="180" rx="8" fill="#ffffff" opacity="0.95"/>
+    <path d="M0 8 L130 110 L260 8" stroke="#fc4a1a" stroke-width="4" fill="none" opacity="0.5"/>
+    <!-- flower seal -->
+    <g transform="translate(130,110)">
+      <circle r="9" fill="#fc4a1a" opacity="0.75"/>
+      <circle cx="14" r="7" fill="#fc4a1a" opacity="0.6"/>
+      <circle cx="-14" r="7" fill="#fc4a1a" opacity="0.6"/>
+      <circle cy="14" r="7" fill="#fc4a1a" opacity="0.6"/>
+      <circle cy="-14" r="7" fill="#fc4a1a" opacity="0.6"/>
+    </g>
+  </g>
+  <circle cx="140" cy="340" r="4" fill="#ffffff" opacity="0.5"/>
+  <circle cx="170" cy="360" r="3" fill="#ffffff" opacity="0.4"/>
+  <circle cx="120" cy="380" r="5" fill="#ffffff" opacity="0.4"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2440d6"/>
+      <stop offset="100%" stop-color="#7d3cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <circle cx="700" cy="80" r="120" fill="#ffffff" opacity="0.06"/>
+  <!-- vinyl record -->
+  <g transform="translate(560,230)">
+    <circle r="150" fill="#0d1030" opacity="0.85"/>
+    <circle r="150" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.15"/>
+    <circle r="118" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.12"/>
+    <circle r="86" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.12"/>
+    <circle r="54" fill="#ffffff" opacity="0.9"/>
+    <circle r="10" fill="#0d1030"/>
+  </g>
+  <!-- musical notes -->
+  <g fill="#ffffff" opacity="0.92">
+    <g transform="translate(120,150)">
+      <ellipse cx="0" cy="60" rx="18" ry="13" transform="rotate(-12 0 60)"/>
+      <rect x="14" y="-40" width="6" height="100"/>
+      <path d="M14 -40 Q60 -30 60 10 L54 8 Q54 -18 14 -28 Z"/>
+    </g>
+    <g transform="translate(230,230)">
+      <ellipse cx="0" cy="45" rx="14" ry="10" transform="rotate(-12 0 45)"/>
+      <rect x="10" y="-30" width="5" height="75"/>
+    </g>
+  </g>
+  <!-- sound wave -->
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.55">
+    <line x1="120" y1="360" x2="120" y2="390"/>
+    <line x1="145" y1="340" x2="145" y2="410"/>
+    <line x1="170" y1="320" x2="170" y2="430"/>
+    <line x1="195" y1="350" x2="195" y2="400"/>
+    <line x1="220" y1="365" x2="220" y2="385"/>
+    <line x1="245" y1="330" x2="245" y2="420"/>
+    <line x1="270" y1="355" x2="270" y2="395"/>
+  </g>
+</svg>

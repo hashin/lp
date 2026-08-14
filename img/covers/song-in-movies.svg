@@ -1,41 +1,40 @@
 <svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2440d6"/>
-      <stop offset="100%" stop-color="#7d3cff"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="450" fill="url(#bg2)"/>
-  <circle cx="700" cy="80" r="120" fill="#ffffff" opacity="0.06"/>
+  <rect width="800" height="450" fill="#04485a"/>
+  <circle cx="690" cy="430" r="230" fill="#0a6478"/>
+  <circle cx="60" cy="30" r="120" fill="#0a6478"/>
+  <!-- halftone texture, bottom-left -->
+  <g fill="#4a92a8" opacity="0.35">
+    <circle cx="70" cy="360" r="3"/><circle cx="95" cy="360" r="3"/><circle cx="120" cy="360" r="3"/>
+    <circle cx="70" cy="385" r="3"/><circle cx="95" cy="385" r="3"/><circle cx="120" cy="385" r="3"/>
+    <circle cx="70" cy="410" r="3"/><circle cx="95" cy="410" r="3"/><circle cx="120" cy="410" r="3"/>
+  </g>
   <!-- vinyl record -->
-  <g transform="translate(560,230)">
-    <circle r="150" fill="#0d1030" opacity="0.85"/>
-    <circle r="150" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.15"/>
-    <circle r="118" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.12"/>
-    <circle r="86" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.12"/>
-    <circle r="54" fill="#ffffff" opacity="0.9"/>
-    <circle r="10" fill="#0d1030"/>
+  <g transform="translate(530,225)">
+    <circle r="165" fill="#faf6ec"/>
+    <circle r="165" fill="none" stroke="#04485a" stroke-width="2" opacity="0.5"/>
+    <circle r="128" fill="none" stroke="#04485a" stroke-width="2" opacity="0.4"/>
+    <circle r="92" fill="none" stroke="#04485a" stroke-width="2" opacity="0.4"/>
+    <circle r="56" fill="#04485a"/>
+    <circle r="10" fill="#faf6ec"/>
   </g>
   <!-- musical notes -->
-  <g fill="#ffffff" opacity="0.92">
-    <g transform="translate(120,150)">
-      <ellipse cx="0" cy="60" rx="18" ry="13" transform="rotate(-12 0 60)"/>
-      <rect x="14" y="-40" width="6" height="100"/>
-      <path d="M14 -40 Q60 -30 60 10 L54 8 Q54 -18 14 -28 Z"/>
+  <g fill="#faf6ec">
+    <g transform="translate(140,150)">
+      <ellipse cx="0" cy="62" rx="19" ry="14" transform="rotate(-12 0 62)"/>
+      <rect x="15" y="-42" width="7" height="104"/>
+      <path d="M15 -42 Q64 -32 64 10 L57 8 Q57 -18 15 -28 Z"/>
     </g>
-    <g transform="translate(230,230)">
-      <ellipse cx="0" cy="45" rx="14" ry="10" transform="rotate(-12 0 45)"/>
-      <rect x="10" y="-30" width="5" height="75"/>
+    <g transform="translate(255,235)">
+      <ellipse cx="0" cy="46" rx="15" ry="11" transform="rotate(-12 0 46)"/>
+      <rect x="11" y="-30" width="6" height="76"/>
     </g>
   </g>
   <!-- sound wave -->
-  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.55">
-    <line x1="120" y1="360" x2="120" y2="390"/>
-    <line x1="145" y1="340" x2="145" y2="410"/>
-    <line x1="170" y1="320" x2="170" y2="430"/>
-    <line x1="195" y1="350" x2="195" y2="400"/>
-    <line x1="220" y1="365" x2="220" y2="385"/>
-    <line x1="245" y1="330" x2="245" y2="420"/>
-    <line x1="270" y1="355" x2="270" y2="395"/>
+  <g stroke="#faf6ec" stroke-width="8" stroke-linecap="round" opacity="0.85">
+    <line x1="130" y1="355" x2="130" y2="390"/>
+    <line x1="158" y1="330" x2="158" y2="412"/>
+    <line x1="186" y1="310" x2="186" y2="434"/>
+    <line x1="214" y1="340" x2="214" y2="404"/>
+    <line x1="242" y1="358" x2="242" y2="384"/>
   </g>
 </svg>

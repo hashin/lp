@@ -40,10 +40,10 @@
   }
 }
 
-.cover-1 { background: url('img/covers/do-aur-do-pyaar.svg') center/cover no-repeat, linear-gradient(135deg, #ff6b4a, #ff3d81); }
-.cover-2 { background: url('img/covers/song-in-movies.svg') center/cover no-repeat, linear-gradient(135deg, #2440d6, #7d3cff); }
-.cover-3 { background: url('img/covers/kannathil-muthamittal.svg') center/cover no-repeat, linear-gradient(135deg, #0f9b8e, #0c5c74); }
-.cover-4 { background: url('img/covers/minnaram.svg') center/cover no-repeat, linear-gradient(135deg, #f7b733, #fc4a1a); }
+.cover-1 { background: url('img/covers/do-aur-do-pyaar.svg?v=2') center/cover no-repeat, #7a0e48; }
+.cover-2 { background: url('img/covers/song-in-movies.svg?v=2') center/cover no-repeat, #04485a; }
+.cover-3 { background: url('img/covers/kannathil-muthamittal.svg?v=2') center/cover no-repeat, #0a5f57; }
+.cover-4 { background: url('img/covers/minnaram.svg?v=2') center/cover no-repeat, #9c5b12; }
 
 /* ---------------------------------------------------------------- */
 /* Base                                                               */

@@ -4,31 +4,34 @@
 Essay body text lives inside <div class="essay-body"> ... </div> of each file in
 essays/ and is copied through byte-for-byte; only the surrounding page chrome is
 rebuilt. To add an essay: write its HTML (copy essays/template.html), add an
-entry to ESSAYS below (newest first), then run:  python3 tools/build.py
+entry to ESSAYS below (newest first, with its publish date), then run:  python3 tools/build.py
 """
-import html, pathlib, re
+import datetime, html, pathlib, re
+
+def fmt(d):
+    return datetime.date.fromisoformat(d).strftime("%b %d, %Y")
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAIL = "mailto:mail@hashin.me?subject=From%20Have%20You%20Met%20Hashin?"
 
 # ---------------------------------------------------------------- content ----
 ESSAYS = [  # newest first
-    dict(slug="the-seductive-charm-of-do-aur-do-pyaar", no="04", cat="film", catl="Film Essay",
+    dict(slug="the-seductive-charm-of-do-aur-do-pyaar", date="2024-12-15", no="04", cat="film", catl="Film Essay",
          list_title="The Seductive charm that worked for Do aur Do Pyaar.",
          sub="Yesterday evening, I skipped my gym session to watch this movie called “Do aur Do Pyaar” (Two plus two equals love).",
          mins=9, cover="do-aur-do-pyaar.svg", icon="hearts"),
-    dict(slug="song-in-movies-that-live-long", no="03", cat="music", catl="Film Essay",
+    dict(slug="song-in-movies-that-live-long", date="2023-03-04", no="03", cat="music", catl="Film Essay",
          list_title="A study of songs in movies that live long – Part 1",
          sub="Songs in Indian movies have an interesting story to tell.",
          mins=10, cover="song-in-movies.svg", icon="note"),
-    dict(slug="kannathil-muthamittal", no="02", cat="film", catl="Film Essay",
-         list_title="Thoughts on Kannathil Muthamittal, 2002",
-         sub="A few movies have moved me the way Kannathil Muthamittal has done.",
-         mins=6, cover="kannathil-muthamittal.svg", icon="dove"),
-    dict(slug="what-was-so-special-about-minnaram", no="01", cat="film", catl="Film Essay",
+    dict(slug="what-was-so-special-about-minnaram", date="2022-06-27", no="02", cat="film", catl="Film Essay",
          list_title="What made Minnaram, 1994, work?",
          sub="Minnaram happened to me when I was a kid.",
          mins=7, cover="minnaram.svg", icon="bolt"),
+    dict(slug="kannathil-muthamittal", date="2022-03-30", no="01", cat="film", catl="Film Essay",
+         list_title="Thoughts on Kannathil Muthamittal, 2002",
+         sub="A few movies have moved me the way Kannathil Muthamittal has done.",
+         mins=6, cover="kannathil-muthamittal.svg", icon="dove"),
 ]
 FILES = {
     "the-seductive-charm-of-do-aur-do-pyaar": "the-seductive-charm-of-do-aur-do-pyaar.html",
@@ -213,7 +216,7 @@ def build_home():
               <a href="essays/{FILES[e["slug"]]}">
                 <div class="feat-tile"><img src="img/covers/{e["cover"]}" alt=""></div>
                 <div class="feat-body">
-                  <div class="feat-meta"><span class="chip solid">Latest</span><span class="chip">{e["catl"]}</span></div>
+                  <div class="feat-meta"><span class="chip solid">Latest</span><span class="chip">{e["catl"]}</span><time class="feat-date" datetime="{e["date"]}">{fmt(e["date"])}</time></div>
                   <div class="p-title">{e["list_title"]}</div>
                   <div class="feat-excerpt">{e["sub"]}</div>
                 </div>
@@ -223,7 +226,7 @@ def build_home():
         else:
             rows.append(f'''<li class="post stag" style="--i:{i}" data-cat="{e["cat"]}" data-search="{search}">
               <a href="essays/{FILES[e["slug"]]}">
-                <span class="p-lead">{pixel_svg(e["icon"], "row-pxg")}<span class="p-no">No. {e["no"]}</span></span>
+                <span class="p-lead">{pixel_svg(e["icon"], "row-pxg")}<time class="p-no" datetime="{e["date"]}">{fmt(e["date"])}</time></span>
                 <span class="p-title">{e["list_title"]}</span>
                 <span class="p-time">{e["mins"]} min</span>
               </a>
@@ -321,6 +324,9 @@ def build_article(path, e, prev, nxt, template=False):
     base = "../"
     og_html = "\n    ".join(og) + "\n    " if og else ""
     mins = f'{e["mins"]} min' if e else "X min"
+    pub = f'<time datetime="{e["date"]}">{fmt(e["date"])}</time>' if e else "Mon DD, YYYY"
+    if e:
+        og = og + [f'<meta property="article:published_time" content="{e["date"]}" />']
     cover = f'<img src="../img/covers/{e["cover"]}" alt="">' if e else ""
     sub = f'<p class="a-sub">{e["sub"]}</p>' if e else ""
     cat = e["catl"] if e else "Film Essay"
@@ -348,6 +354,7 @@ def build_article(path, e, prev, nxt, template=False):
             <dl class="a-meta">
               <div><dt class="label">Author</dt><dd>Hashin Jithu</dd></div>
               <div><dt class="label">Category</dt><dd>{cat}</dd></div>
+              <div><dt class="label">Published</dt><dd>{pub}</dd></div>
               <div><dt class="label">Reading time</dt><dd>{mins}</dd></div>
             </dl>
           </div>

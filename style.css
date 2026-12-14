@@ -502,3 +502,8 @@ img { max-width: 100%; display: block; }
   html { scroll-behavior: auto; }
   .reveal, .intro .stag { opacity: 1; transform: none; }
 }
+
+/* dates */
+.feat-date { margin-left: 14px; color: var(--ink-3); }
+.a-meta { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 860px) { .a-meta { grid-template-columns: 1fr; } }

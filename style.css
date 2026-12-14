@@ -507,3 +507,8 @@ img { max-width: 100%; display: block; }
 .feat-date { margin-left: 14px; color: var(--ink-3); }
 .a-meta { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 860px) { .a-meta { grid-template-columns: 1fr; } }
+
+/* pixel-icon tiles (replace cover images) */
+.feat-tile, .a-tile { display: grid; place-items: center; }
+.tile-pxg { width: 72%; height: auto; fill: var(--tile-ink); transition: transform .8s var(--ease-out); }
+.post.feat > a:hover .tile-pxg { transform: scale(1.06); }

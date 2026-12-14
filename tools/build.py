@@ -19,19 +19,19 @@ ESSAYS = [  # newest first
     dict(slug="the-seductive-charm-of-do-aur-do-pyaar", date="2024-12-15", no="04", cat="film", catl="Film Essay",
          list_title="The Seductive charm that worked for Do aur Do Pyaar.",
          sub="Yesterday evening, I skipped my gym session to watch this movie called “Do aur Do Pyaar” (Two plus two equals love).",
-         mins=9, cover="do-aur-do-pyaar.svg", icon="hearts"),
+         mins=9, icon="hearts"),
     dict(slug="song-in-movies-that-live-long", date="2023-03-04", no="03", cat="music", catl="Film Essay",
          list_title="A study of songs in movies that live long – Part 1",
          sub="Songs in Indian movies have an interesting story to tell.",
-         mins=10, cover="song-in-movies.svg", icon="note"),
+         mins=10, icon="note"),
     dict(slug="what-was-so-special-about-minnaram", date="2022-06-27", no="02", cat="film", catl="Film Essay",
          list_title="What made Minnaram, 1994, work?",
          sub="Minnaram happened to me when I was a kid.",
-         mins=7, cover="minnaram.svg", icon="bolt"),
+         mins=7, icon="bolt"),
     dict(slug="kannathil-muthamittal", date="2022-03-30", no="01", cat="film", catl="Film Essay",
          list_title="Thoughts on Kannathil Muthamittal, 2002",
          sub="A few movies have moved me the way Kannathil Muthamittal has done.",
-         mins=6, cover="kannathil-muthamittal.svg", icon="dove"),
+         mins=6, icon="dove"),
 ]
 FILES = {
     "the-seductive-charm-of-do-aur-do-pyaar": "the-seductive-charm-of-do-aur-do-pyaar.html",
@@ -214,7 +214,7 @@ def build_home():
         if i == 0:
             rows.append(f'''<li class="post feat stag" style="--i:{i}" data-cat="{e["cat"]}" data-search="{search}">
               <a href="essays/{FILES[e["slug"]]}">
-                <div class="feat-tile"><img src="img/covers/{e["cover"]}" alt=""></div>
+                <div class="feat-tile">{pixel_svg(e["icon"], "tile-pxg")}</div>
                 <div class="feat-body">
                   <div class="feat-meta"><span class="chip solid">Latest</span><span class="chip">{e["catl"]}</span><time class="feat-date" datetime="{e["date"]}">{fmt(e["date"])}</time></div>
                   <div class="p-title">{e["list_title"]}</div>
@@ -327,7 +327,7 @@ def build_article(path, e, prev, nxt, template=False):
     pub = f'<time datetime="{e["date"]}">{fmt(e["date"])}</time>' if e else "Mon DD, YYYY"
     if e:
         og = og + [f'<meta property="article:published_time" content="{e["date"]}" />']
-    cover = f'<img src="../img/covers/{e["cover"]}" alt="">' if e else ""
+    cover = pixel_svg(e["icon"], "tile-pxg") if e else ""
     sub = f'<p class="a-sub">{e["sub"]}</p>' if e else ""
     cat = e["catl"] if e else "Film Essay"
     pn = ""
